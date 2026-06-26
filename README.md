@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Palak Mundane 👋
 
-<!--
-**palakmundane-ux/palakmundane-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | B.Tech CSE Student | Web Developer
 
-Here are some ideas to get you started:
+💻 Passionate about building responsive and modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+- React.js
+- Next.js
+- Tailwind CSS
+- DSA in C
+- Backend Development
+
+🚀 Projects:
+- 🍜 Cafe Mukbang Website
+- 🚑 RoadSOS
+- 🎓 ScholarSync
+- 📝 Online Examination Portal
+
+📫 Reach me:
+- LinkedIn: https://github.com/palakmundane-ux
+- Email: palakmundane@gmail.com
