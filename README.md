@@ -4,37 +4,32 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=I+build+products%2C+not+just+pages.;Next.js+%C2%B7+Express+%C2%B7+PostgreSQL+%C2%B7+Python;Real+features.+Real+APIs.+Real+tests.;Open+to+remote+internships+%E2%80%94+let's+talk." />
 
-<br/>
+<br/><br/>
 
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A9%20HIRE%20ME-8B5CF6?style=for-the-badge" /></a>
-<a href="https://www.linkedin.com/in/palak-mundane-813b083a2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="#-featured-projects"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20SEE%20MY%20WORK-181717?style=for-the-badge" /></a>
-<img src="https://img.shields.io/badge/Open%20to-Remote%20Internships-22C55E?style=for-the-badge" />
+<a href="mailto:palakmundane@gmail.com"><img src="https://img.shields.io/badge/Email-palakmundane@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/palak-mundane-813b083a2/"><img src="https://img.shields.io/badge/LinkedIn-Palak%20Mundane-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/palakmundane-ux"><img src="https://img.shields.io/badge/GitHub-palakmundane--ux-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<img src="https://img.shields.io/badge/%E2%9C%85%20Open%20to-Remote%20Internships-22C55E?style=for-the-badge" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Projects-4%20Full%20Stack%20%26%20AI-8B5CF6?style=flat-square&labelColor=090B1A" />
 <img src="https://img.shields.io/badge/Freelance%20Clients-2-8B5CF6?style=flat-square&labelColor=090B1A" />
 <img src="https://img.shields.io/badge/Hackathons-Active-8B5CF6?style=flat-square&labelColor=090B1A" />
-<img src="https://img.shields.io/badge/Education-CSE%20%C2%B7%20SRM%20AP-8B5CF6?style=flat-square&labelColor=090B1A" />
+<img src="https://img.shields.io/badge/CSE-SRM%20University%20AP-8B5CF6?style=flat-square&labelColor=090B1A" />
 <img src="https://komarev.com/ghpvc/?username=palakmundane-ux&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS&labelColor=090B1A" />
 
 </div>
 
 <br/>
 
-<div align="center">
-
-### ⚡ In 10 seconds
-
-</div>
-
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
 
 ### 🧭 Builds Products
-**Averix**, a full stack project-management SaaS with AI risk scoring, dependency graphs and real-time boards.
+**Averix**: a full stack project-management SaaS with risk scoring, dependency graphs and real-time boards.
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -52,133 +47,207 @@ Typed code, validated APIs, **automated tests** (Vitest, Playwright) and honest,
 </tr>
 </table>
 
-<div align="center">
+<br/>
 
-**Looking for a remote Frontend / Full Stack intern who ships?** → <a href="mailto:YOUR_EMAIL@gmail.com"><b>Let's talk</b></a>
-
-</div>
-
----
-
-## 👋 About Me
-
-I'm **Palak**, a Computer Science Engineering student at **SRM University AP**. I build the whole product: the UI, the API, the database, auth and tests. My rule is simple: **ship real, working features, no fake demos.**
-
-```ts
-const palak = {
-  role: "Full Stack Developer (CSE, SRM University AP)",
-  stack: ["Next.js", "TypeScript", "Express", "PostgreSQL", "Prisma", "Python"],
-  proof: ["Averix", "NAZAR AI", "eSim ToolPilot", "ScholarSync", "2 client sites"],
-  lookingFor: "Remote Frontend / Full Stack / Web internship",
-  availability: "Open now",
-};
-```
-
----
-
-## 🚀 Featured Projects
-
-### 🧭 Averix — Intelligent Project & Team Workspace
-**Flagship full stack SaaS** · `Next.js` `TypeScript` `Express` `PostgreSQL` `Prisma` `Socket.IO`
-
-A project management platform that doesn't just track tasks, it tells you when a project is in trouble.
-
-| Feature | What it does |
-|---|---|
-| 🛟 **Project Rescue** | Risk scoring to flag projects drifting off track |
-| 🧬 **Project DNA** | Interactive dependency graph (React Flow) |
-| 💬 **Talk to Your Project** | AI assistant that answers questions about your project |
-| ⚖️ **Team Balance** | Workload visibility across team members |
-| ⏪ **Project Replay** | Replay how a project evolved over time |
-| 📋 **FlowBoard** | Real-time kanban board |
-
-**Engineering:** Next.js App Router · Tailwind + shadcn/ui · REST API on Express · Prisma ORM · session auth · Zod validation · Recharts · tested with Vitest and Playwright.
-
-<a href="https://github.com/palakmundane-ux?tab=repositories">📂 Repository ↗</a> <!-- TODO: replace with direct Averix repo link -->
-
----
-
-### 🛣️ NAZAR AI — Road Safety Intelligence & Intervention Lab
-**Hackathon project** · `Python` `FastAPI` `Streamlit` `Computer Vision`
-
-> *Don't just detect danger. Discover it, understand it, and design safer roads.*
-
-Analyses real intersection video to find conflicts and hidden hazards, then lets planners **test interventions** before building them.
-
-- 🎥 Real detection and tracking on road-intersection footage
-- 🔍 Conflict fingerprinting and hotspot discovery
-- 🧪 **Safety Lab** for testing and prioritising interventions
-- 📄 Exportable PDF safety reports
-- ✅ Backend APIs, automated tests and reproducible sample data
-
-<a href="https://github.com/palakmundane-ux?tab=repositories">📂 Repository ↗</a> <!-- TODO: direct link -->
-
----
-
-### ⚡ eSim ToolPilot — Intelligent Tool Manager
-**Desktop software** · `Python` `PySide6` · built for the **FOSSEE, IIT Bombay** eSim ecosystem
-
-Automates the painful part of setting up circuit-simulation tooling.
-
-- 🖥️ Dashboard with sidebar navigation
-- 📦 Package manager detection and dependency management
-- ✔️ System compatibility checker
-- 🔧 Detection of KiCad and Ngspice, plus a software installer
-
-<a href="https://github.com/palakmundane-ux?tab=repositories">📂 Repository ↗</a> <!-- TODO: direct link -->
-
----
-
-### 📚 ScholarSync — AI Research Intelligence Platform
-**Team project (7 members)** · `React` `Tailwind CSS` `Framer Motion` `Vercel`
-
-*"Google Discover for research + LinkedIn for scholars."* Personalised research feed, AI summaries, research-gap identification and mentor matching, with an animated, dark-mode-ready UI.
-
-<a href="https://github.com/palakmundane-ux?tab=repositories">📂 Repository ↗</a> · <a href="YOUR_SCHOLARSYNC_LIVE_URL">🌐 Live Demo ↗</a> <!-- TODO: add links -->
-
----
-
-## 💼 Freelance Work
-
-**2 client collaborations**: requirements, design, build, delivery.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34216B,100:8B5CF6&height=48&section=header&text=ABOUT%20ME&fontSize=22&fontColor=FFFFFF" width="100%" />
 
 <table>
 <tr>
-<td>
+<td width="62%" valign="top">
 
-### 🍜 Mukbang Cage
-Client website for a food brand: responsive, brand-focused, built for real customers.
+### Hi, I'm Palak 👋
 
-<a href="YOUR_MUKBANG_CAGE_WEBSITE_URL">🌐 Live Site ↗</a> · <a href="YOUR_MUKBANG_CAGE_GITHUB_URL">💻 Code ↗</a>
+I'm a **Computer Science Engineering student at SRM University AP** who builds the *whole* product: the interface, the API, the database, authentication and tests.
+
+My rule is simple: **ship real, working features. No fake demos, no invented numbers.**
+
+Right now I'm building **Averix** (my flagship SaaS) and **NAZAR AI** (a road-safety hackathon project), and I'm looking for a **remote internship** where I can contribute to a real product and learn from experienced engineers.
+
+📩 <a href="mailto:palakmundane@gmail.com"><b>palakmundane@gmail.com</b></a>
+
+</td>
+<td width="38%" valign="top">
+
+### ⚡ Quick Facts
+
+🎓 CSE · SRM University AP<br/>
+💻 Full Stack Web Development<br/>
+🧠 AI-powered products<br/>
+💼 2 freelance clients<br/>
+🏆 Hackathon builder<br/>
+🌍 Remote-ready<br/>
+🟢 **Available now**
 
 </td>
 </tr>
 </table>
 
-**Available for:** business websites · landing pages · website revamps · frontend builds
+<br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34216B,100:8B5CF6&height=48&section=header&text=FEATURED%20PROJECTS&fontSize=22&fontColor=FFFFFF" width="100%" />
 
-## 🛠️ Tech Stack
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🧭 Averix: Intelligent Project & Team Workspace
+**⭐ Flagship full stack SaaS**
+
+A project management platform that doesn't just track tasks. It tells you when a project is in trouble.
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+
+| | Feature | What it does |
+|---|---|---|
+| 🛟 | **Project Rescue** | Risk scoring to flag projects drifting off track |
+| 🧬 | **Project DNA** | Interactive dependency graph (React Flow) |
+| 💬 | **Talk to Your Project** | AI assistant that answers questions about your project |
+| ⚖️ | **Team Balance** | Workload visibility across the team |
+| ⏪ | **Project Replay** | Replay how a project evolved over time |
+| 📋 | **FlowBoard** | Real-time kanban board |
+
+**Engineering:** App Router · shadcn/ui · REST API on Express · Prisma ORM · session auth · Zod validation · Recharts · Vitest + Playwright
+
+<a href="https://github.com/palakmundane-ux?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%93%82%20View%20Repository-181717?style=for-the-badge" /></a> <!-- TODO: direct Averix repo link -->
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛣️ NAZAR AI
+**Road Safety Intelligence & Intervention Lab**
+
+*Don't just detect danger. Discover it, understand it, and design safer roads.*
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+
+- 🎥 Real detection and tracking on intersection video
+- 🔍 Conflict fingerprinting and hotspot discovery
+- 🧪 **Safety Lab** to test interventions
+- 📄 Exportable PDF reports
+- ✅ APIs, tests and reproducible sample data
+
+<a href="https://github.com/palakmundane-ux?tab=repositories"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" /></a> <!-- TODO: direct link -->
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ eSim ToolPilot
+**Intelligent Tool Manager** for the FOSSEE, IIT Bombay eSim ecosystem
+
+*Automates the painful part of setting up circuit-simulation tooling.*
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" />
+
+- 🖥️ Dashboard with sidebar navigation
+- 📦 Package manager and dependency detection
+- ✔️ System compatibility checker
+- 🔧 KiCad and Ngspice detection and installer
+
+<a href="https://github.com/palakmundane-ux?tab=repositories"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" /></a> <!-- TODO: direct link -->
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📚 ScholarSync: AI Research Intelligence Platform
+**Team project · 7 members** · *"Google Discover for research + LinkedIn for scholars."*
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+
+Personalised research feed · AI summaries · research-gap identification · mentor matching · animated, dark-mode-ready UI.
+
+<a href="https://github.com/palakmundane-ux?tab=repositories"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github" /></a>
+<a href="YOUR_SCHOLARSYNC_LIVE_URL"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square" /></a> <!-- TODO: add links -->
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34216B,100:8B5CF6&height=48&section=header&text=FREELANCE%20STUDIO&fontSize=22&fontColor=FFFFFF" width="100%" />
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### 🍜 Mukbang Cage
+**Client website · Freelance**
+
+A responsive, brand-focused website that gives a food brand a real online presence.
+
+<a href="YOUR_MUKBANG_CAGE_WEBSITE_URL"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Site-22C55E?style=for-the-badge" /></a>
+<a href="YOUR_MUKBANG_CAGE_GITHUB_URL"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" /></a>
+
+</td>
+<td width="40%" valign="top">
+
+### 🤝 I can build
+✔ Business websites<br/>
+✔ Landing pages<br/>
+✔ Website revamps<br/>
+✔ Frontend interfaces
+
+<a href="mailto:palakmundane@gmail.com"><b>Start a project →</b></a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34216B,100:8B5CF6&height=48&section=header&text=TECH%20STACK&fontSize=22&fontColor=FFFFFF" width="100%" />
 
 <div align="center">
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
+<br/>
 
-**Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,python,fastapi&theme=dark" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 
-**Languages & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=java,cpp,git,github,vscode,figma,vercel&theme=dark" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 
 </div>
 
----
+<br/>
 
-## 📊 GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34216B,100:8B5CF6&height=48&section=header&text=GITHUB%20STATS&fontSize=22&fontColor=FFFFFF" width="100%" />
 
 <div align="center">
+
+<br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=palakmundane-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakmundane-ux&layout=compact&theme=tokyonight&hide_border=true" />
@@ -193,22 +262,26 @@ Client website for a food brand: responsive, brand-focused, built for real custo
 
 </div>
 
----
+<br/>
 
-## 🎯 Currently
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34216B,100:8B5CF6&height=48&section=header&text=CURRENTLY&fontSize=22&fontColor=FFFFFF" width="100%" />
 
-- 🔨 Building **Averix** step by step as my flagship portfolio project
-- 🏆 Developing **NAZAR AI** for a hackathon
-- 📖 Going deeper into backend engineering, testing and cloud
-- 🔎 Looking for a **remote internship** in Frontend / Full Stack / Web Development
+<table>
+<tr>
+<td width="25%" align="center">🔨<br/><b>Building</b><br/>Averix SaaS</td>
+<td width="25%" align="center">🏆<br/><b>Hackathon</b><br/>NAZAR AI</td>
+<td width="25%" align="center">📖<br/><b>Learning</b><br/>Backend, testing, cloud</td>
+<td width="25%" align="center">🔎<br/><b>Seeking</b><br/>Remote internship</td>
+</tr>
+</table>
 
----
+<br/>
 
 <div align="center">
 
 ### Let's build something good.
 
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/LET'S%20WORK%20TOGETHER-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:palakmundane@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/palak-mundane-813b083a2/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:34216B,100:090B1A&height=120&section=footer" width="100%" />
