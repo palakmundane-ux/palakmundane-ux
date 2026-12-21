@@ -1,19 +1,60 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:090B1A,50:34216B,100:8B5CF6&height=220&section=header&text=PALAK%20MUNDANE&fontSize=55&fontColor=FFFFFF&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER%20%7C%20FREELANCER%20%7C%20PRODUCT%20BUILDER&descSize=13&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,40:34216B,100:8B5CF6&height=260&section=header&text=Palak%20Mundane&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Freelancer%20%C2%B7%20Product%20Builder&descSize=20&descAlignY=60&animation=twinkling" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+full+stack+products+end+to+end.;Next.js+%C2%B7+Express+%C2%B7+PostgreSQL+%C2%B7+Python.;2+freelance+clients.+4+shipped+project+concepts.;Open+to+remote+internships." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=I+build+products%2C+not+just+pages.;Next.js+%C2%B7+Express+%C2%B7+PostgreSQL+%C2%B7+Python;Real+features.+Real+APIs.+Real+tests.;Open+to+remote+internships+%E2%80%94+let's+talk." />
 
 <br/>
 
+<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A9%20HIRE%20ME-8B5CF6?style=for-the-badge" /></a>
 <a href="https://www.linkedin.com/in/palak-mundane-813b083a2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Remote%20Internships-22C55E?style=for-the-badge" />
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20SEE%20MY%20WORK-181717?style=for-the-badge" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Remote%20Internships-22C55E?style=for-the-badge" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=palakmundane-ux&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/badge/Projects-4%20Full%20Stack%20%26%20AI-8B5CF6?style=flat-square&labelColor=090B1A" />
+<img src="https://img.shields.io/badge/Freelance%20Clients-2-8B5CF6?style=flat-square&labelColor=090B1A" />
+<img src="https://img.shields.io/badge/Hackathons-Active-8B5CF6?style=flat-square&labelColor=090B1A" />
+<img src="https://img.shields.io/badge/Education-CSE%20%C2%B7%20SRM%20AP-8B5CF6?style=flat-square&labelColor=090B1A" />
+<img src="https://komarev.com/ghpvc/?username=palakmundane-ux&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS&labelColor=090B1A" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### ⚡ In 10 seconds
+
+</div>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🧭 Builds Products
+**Averix**, a full stack project-management SaaS with AI risk scoring, dependency graphs and real-time boards.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 💼 Delivers for Clients
+**2 freelance projects** from requirements to launch, including a live brand website.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🧪 Engineers Properly
+Typed code, validated APIs, **automated tests** (Vitest, Playwright) and honest, reproducible demos.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**Looking for a remote Frontend / Full Stack intern who ships?** → <a href="mailto:YOUR_EMAIL@gmail.com"><b>Let's talk</b></a>
 
 </div>
 
@@ -21,15 +62,15 @@
 
 ## 👋 About Me
 
-I'm **Palak**, a Computer Science Engineering student at **SRM University AP**. I build full stack products: not just UIs, but the APIs, databases, auth and tests behind them.
+I'm **Palak**, a Computer Science Engineering student at **SRM University AP**. I build the whole product: the UI, the API, the database, auth and tests. My rule is simple: **ship real, working features, no fake demos.**
 
 ```ts
 const palak = {
-  role: "Full Stack Developer (CSE student, SRM University AP)",
+  role: "Full Stack Developer (CSE, SRM University AP)",
   stack: ["Next.js", "TypeScript", "Express", "PostgreSQL", "Prisma", "Python"],
-  experience: "2 freelance client projects + 4 self-driven products",
+  proof: ["Averix", "NAZAR AI", "eSim ToolPilot", "ScholarSync", "2 client sites"],
   lookingFor: "Remote Frontend / Full Stack / Web internship",
-  principle: "Ship real, working features. No fake demos.",
+  availability: "Open now",
 };
 ```
 
